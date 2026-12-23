@@ -1,0 +1,19 @@
+Customer Churn Risk Analysis:
+
+Based on your two Power BI dashboard pages And SQL here are the bullet points I can use in My  project documentation
+
+Project Overview
+
+     - Developed a Customer Churn Risk Analysis Dashboard using Power BI AND SQL .
+     - Analyzed customer behavior in a subscription-based business.
+     - Identified churn patterns and factors affecting customer retention.
+     - Converted raw customer data into meaningful business insights.
+
+
+2. Business Insights
+  
+   - The 26–35 age group has the highest churn count, reaching approximately 298 customers.
+   - Basic subscription customers show comparatively higher churn.
+   - Premium subscription customers show comparatively lower churn.
+   - Around 30% of customers have not logged in during the last 60 days.
+   - Gender-wise churn distribution is approximately equal.
