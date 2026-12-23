@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,SubscriptionType,SubscriptionDate,LastLoginDate,TotalSessions,FeedbackScore,IsChurned,subscriptions_Day
+403,"Ritu Patel",39,Female,Standard,2025-01-01,2026-12-06,207,4,0,716
+824,"Nisha Jadeja",37,Female,Standard,2025-01-02,2026-12-09,211,5,0,715
+294,"Rahul Trivedi",36,Male,Standard,2025-01-02,2025-03-29,15,1,1,715
+79,"Nikhil Trivedi",35,Male,Basic,2025-01-03,2026-09-10,80,1,1,714
+829,"Khushi Menon",45,Female,Standard,2025-01-03,2026-10-17,238,5,0,714
+225,"Om Kotak",18,Male,Basic,2025-01-04,2026-11-05,87,5,0,713
+760,"Janvi Nair",41,Female,Standard,2025-01-05,2026-11-22,132,5,0,712
+911,"Arjun Gohil",30,Male,Premium,2025-01-05,2026-06-08,281,2,1,712
+792,"Mitul Singh",18,Male,Standard,2025-01-07,2026-05-14,114,2,1,710
+854,"Riya Kotak",21,Female,Basic,2025-01-07,2025-03-30,9,2,1,710
