@@ -1,7 +1,5 @@
 Customer Churn Risk Analysis:
 
-Based on your two Power BI dashboard pages And SQL here are the bullet points I can use in My  project documentation
-
 Project Overview
 
      - Developed a Customer Churn Risk Analysis Dashboard using Power BI AND SQL .
