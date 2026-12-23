@@ -1,3 +1,4 @@
+
 # 📊 Customer Churn Risk Analysis
 ### Turning Losses into Loyalty | Analyzing Churn Risk in Subscription-Based Services
 
@@ -27,7 +28,7 @@ The dashboard provides insights into customer churn, subscription types, age gro
 ### 01. Overview Dashboard
 
 <p align="center">
-  <img src="Output/Overview.png" width="100%" alt="Overview Dashboard"/>
+  <img src="Output/Overview.png" width="100%" alt="Customer Churn Overview Dashboard"/>
 </p>
 
 **Key Highlights:**
@@ -43,7 +44,7 @@ The dashboard provides insights into customer churn, subscription types, age gro
 ### 02. Customer Churn Information
 
 <p align="center">
-  <img src="Output/Customer%20Churn%20Info.png" width="100%" alt="Customer Churn Information"/>
+  <img src="Output/Customer%20Churn%20Info.png" width="100%" alt="Customer Churn Information Dashboard"/>
 </p>
 
 **Key Highlights:**
@@ -158,4 +159,56 @@ Customer_Churn_risk_Analysis/
 ├── summary/
 │
 └── README.md
+```
 
+---
+
+## 👨‍💻 About Me
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Aspiring-Data%20Analyst-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BCA-Student-purple?style=for-the-badge"/>
+</p>
+
+Hi! I'm **Yash Pandey**, a BCA student and aspiring Data Analyst passionate about working with data, discovering insights, and solving real-world business problems.
+
+I enjoy transforming raw data into meaningful insights through SQL, Python, Excel, and Power BI.
+
+### 💻 Technical Skills
+
+- **Programming:** Python
+- **Database:** SQL, MySQL
+- **Data Visualization:** Power BI, Matplotlib, Seaborn
+- **Data Analysis:** Pandas, NumPy
+- **Spreadsheet:** Microsoft Excel
+- **Tools:** Jupyter Notebook, Git & GitHub
+
+### 🎯 Currently Focused On
+
+- Improving my Data Analytics skills.
+- Building real-world data analytics projects.
+- Learning advanced SQL and Power BI.
+- Creating interactive dashboards.
+- Strengthening my problem-solving abilities.
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/yash-official-ai">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>⭐ If you find this project interesting, don't forget to star the repository!</b>
+</p>
+
+<p align="center">
+  <b>📊 Turning Data into Insights, and Insights into Decisions.</b>
+</p>
+
+<p align="center">
+  Made with ❤️ by Yash Pandey
+</p>
